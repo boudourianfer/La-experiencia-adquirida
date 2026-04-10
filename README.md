@@ -1,1 +1,2 @@
 # La-experiencia-adquirida
+El final (a pesar de que sea corriente ponerlo al principio) a causa de perder si se trata sin tener para ello los conocimientos necesarios. Además, toda la experiencia que el principiante ha adquirido con el revelado y fijado de las copias positivas en papel le servirá de mucho y le capacitará cuando se disponga a tratar sus placas o películas. El orden de las operaciones es el mismo que ha seguido para el positivado y ampliación: revelado, lavado, fijado, hasta el secado final de la copia (en este caso, el negativo).
